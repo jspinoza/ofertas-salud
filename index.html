@@ -1,0 +1,86 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Ofertas seleccionadas · Gestión clínica y docencia</title>
+<style>
+:root{--a:#0f766e;--b:#f0fdfa;--t:#1f2937;--m:#6b7280}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,sans-serif;color:var(--t);background:#f8fafc}
+header{background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;padding:32px 20px}
+header h1{margin:0 0 6px;font-size:1.7rem}header p{margin:0;opacity:.9;max-width:760px}
+main{max-width:960px;margin:0 auto;padding:20px}
+h2{color:var(--a);margin:32px 0 6px}.sub{color:var(--m);margin:0 0 14px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.filtros button{border:1px solid var(--a);background:#fff;color:var(--a);border-radius:20px;padding:6px 14px;cursor:pointer;font:inherit}
+.filtros button.on{background:var(--a);color:#fff}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin:10px 0;display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.card h3{margin:0 0 4px;font-size:1.05rem}.meta{color:var(--m);font-size:.9rem}.calce{margin:6px 0 0;font-size:.93rem}
+.tag{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:10px;margin-right:6px;background:var(--b);color:var(--a);font-weight:600}
+.tag.urg{background:#fef3c7;color:#92400e}.tag.ver{background:#f1f5f9;color:#475569}
+a.btn{flex:none;background:var(--a);color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:600;white-space:nowrap}
+a.btn:focus,a.btn:hover{background:#115e59}
+ul.port{padding-left:18px}ul.port li{margin:6px 0}a{color:var(--a)}
+.nota{background:#fff;border-left:4px solid var(--a);padding:10px 14px;border-radius:6px;color:#374151}
+footer{color:var(--m);font-size:.85rem;text-align:center;padding:30px}
+@media(max-width:600px){.card{flex-direction:column}}
+</style></head><body>
+<header><h1>Ofertas seleccionadas para ti</h1>
+<p>Gestión clínica, gestión de camas, contraloría, GRD, calidad y docencia en enfermería. Primero Chile y después opciones internacionales. Actualizado el 11 de diciembre de 2026.</p></header>
+<main>
+<p class="nota">Cada tarjeta lleva el enlace a la oferta. Las marcadas <b>Confirmada</b> estaban abiertas al revisarlas. Las que dicen <b>Revisar</b> salieron en buscadores y conviene abrirlas para ver si siguen vigentes. Las que cierran pronto aparecen arriba.</p>
+<h2>Chile</h2><p class="sub">Santiago y la Región Metropolitana primero. Algunas son de regiones, por si te interesan.</p>
+<div class="filtros" id="f"></div><div id="cl"></div>
+<h2>Búsquedas listas en portales chilenos</h2><p class="sub">Enlaces que abren la búsqueda ya filtrada, para revisar ofertas nuevas cada semana.</p><ul class="port" id="bq"></ul>
+<h2>Internacional</h2><p class="sub">Trabajo remoto en español, docencia online, colaboración y consultorías. En cada una se indica qué piden.</p><div id="in"></div>
+<h2>Dónde seguir mirando afuera</h2><ul class="port" id="pt"></ul>
+<h2>Si algún día quieres ejercer en otro país</h2>
+<ul class="port">
+<li><b>España:</b> no hay barrera de idioma. La homologación del título tarda y suele pedir formación complementaria. <a href="https://www.ciencia.gob.es/Universidades/validate/homologacion/enfermero.html" target="_blank" rel="noopener">Ver trámite</a></li>
+<li><b>Canadá y Australia:</b> piden inglés clínico alto (IELTS u OET). <a href="https://cna-aiic.ca/en/nursing/regulated-nursing-in-canada/internationally-educated-nurses" target="_blank" rel="noopener">Canadá</a> · <a href="https://nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills" target="_blank" rel="noopener">Australia</a></li>
+<li><b>Alemania:</b> pide alemán B1 o B2 y reconocimiento del título. <a href="https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entering/admission-labour-market/nursing-and-care-professionals" target="_blank" rel="noopener">Ver requisitos</a></li>
+</ul>
+</main><footer>Lista preparada por Kira · diciembre 2026</footer>
+<script>
+const CL=[
+["Gestor Clínico (reemplazo de verano)","Hospital Clínico Universidad de Chile","Independencia","https://externouchile.trabajando.cl/trabajo/6158945-gestor-clinico-reemplazo-de-verano","Cierra 14-dic","Gestión de pacientes y camas en un hospital universitario. Es temporal.","gestion",1,1],
+["Académico/a Disciplinar Enfermería","Universidad de Las Américas","Providencia","https://udla.trabajando.cl/trabajo/6139518-academico-a-disciplinar-enfermeria-providencia","Cierra 20-dic","Docencia en enfermería en Providencia.","docencia",1,1],
+["Académico/a Disciplinar Enfermería","Universidad de Las Américas","Santiago Centro","https://udla.trabajando.cl/trabajo/6140143-academico-a-disciplinar-enfermeria-santiago-centro","Cierra 21-dic","Docencia en enfermería en Santiago Centro.","docencia",1,1],
+["Académico/a Disciplinar Enfermería","Universidad de Las Américas","La Florida","https://udla.trabajando.cl/trabajo/6140116-academico-a-disciplinar-enfermeria-la-florida","Cierra 21-dic","Docencia en enfermería en la RM.","docencia",1,1],
+["Subdirector(a) Gestión del Cuidado de Enfermería","Servicio de Salud Ñuble","Chillán","https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144474&c=0&j=0&tipo=convpostularavisoTrabajo","Cierra 22-dic","Cargo directivo de gestión de enfermería. Es en regiones.","gestion",0,1],
+["Coordinador(a) Campos Clínicos Enfermería","Universidad de Las Américas","Providencia","https://cl.trabajo.org/oferta-5486-421d98234ea65fb99d798c3e7ce51f7d","","Une la gestión con la docencia, en Providencia.","docencia",0,0],
+["Enfermera Gestión Clínica y Calidad (reemplazo pre/postnatal)","Red de clínicas (confidencial)","Santiago","https://www.chiletrabajos.cl/trabajo/enfermera-gestion-clinica-y-calidad-3767997","Hasta 24-ene","Auditorías, indicadores de calidad y contraloría clínica, sin atención directa.","gestion",1,0],
+["Coordinador(a) de Carrera Enfermería","CFT Santo Tomás","Puente Alto","https://santotomas.trabajando.cl/trabajo/6156111-coordinador-a-de-carrera-enfermeria-jornada-laboral-mixta-diurna-vespertina-sede-puente-alto-oferta-inclusiva","Cierra 29-ene","Coordinación académica de una carrera de enfermería.","docencia",1,0],
+["Director(a) Escuela de Enfermería","Universidad Católica Silva Henríquez","La Florida","https://www.laborum.cl/empleos/director-a-escuela-de-enfermeria-lo-canas-universidad-catolica-silva-henriquez-1118667672.html","","Dirección académica de una escuela de enfermería.","docencia",0,0],
+["Jefe de sección Control de Calidad Hospitalaria y PAM","Isapre Banmédica","Santiago","https://cl.jooble.org/jdp/7841841735665573523","","Jefatura de contraloría y calidad en isapre.","contraloria",0,0],
+["Coordinador de Contraloría Médica","Nueva Masvida","Las Condes","https://cl.indeed.com/q-contraloria-medica-empleos.html","","Contraloría en isapre. Pide enfermera universitaria (el enlace abre la búsqueda en Indeed).","contraloria",0,0],
+["Coordinador de Contraloría Médica","Impacto en Salud","Santiago","https://cl.jooble.org/jdp/-3003021189760123325","","Coordinación de contraloría médica.","contraloria",0,0],
+["Enfermero(a) Contralor","Fundación (Santiago)","Santiago","https://cl.redte.com/ad/96292/enfermeroa-contralor-ndash-contraloria-medica","","Contraloría. Valora experiencia en Fonasa e isapres.","contraloria",0,0],
+["Enfermera con experiencia en gestión de camas","Instituto Neurológico (vía Stato Consultores)","Santiago","https://cl.trabajo.org/oferta-1401-60c781f737f675633c5d88900be88059","","Gestión de camas. Pide 2 años de experiencia y un diplomado en gestión.","gestion",0,0],
+["Enfermera(o) Coordinador(a) Médico Quirúrgico","ACHS · Hospital del Trabajador","Providencia","https://trabajos.achs.cl/job/Providencia-Enfermera%28o%29-Coordinador%28a%29-M%C3%A9dico-Quir%C3%BAgico-Hospital-del-Trabajador-Achs-Salud-Prov/1338669562/","","Coordinación de servicio. Puede tener parte asistencial.","gestion",0,0],
+["Enfermera Supervisora CDT","Hospital Militar de Santiago","La Reina","https://www.laborum.cl/empleos/enfermera-supervisora-cdt-hospital-militar-de-santiago-1118514622.html","","Supervisión de una unidad ambulatoria.","gestion",0,0],
+["Enfermera/o Clínico (gestión y supervisión)","Confidencial","Santiago","https://www.chiletrabajos.cl/trabajo/enfermera-o-cl-nico-3941280","Hasta 13-feb","Gestión y supervisión de equipos.","gestion",0,0],
+["Codificador GRD","Clínica privada","Providencia","https://www.chiletrabajos.cl/trabajo/codificador-grd-3929209","Hasta 24-ene","GRD y codificación. La renta es más baja.","grd",1,0],
+["Codificador/a GRD","RedSalud Vitacura","Vitacura","https://www.trabajando.cl/trabajo/6070609-codificador-a-grd-redsalud-vitacura","","GRD en clínica.","grd",0,0],
+["Jefatura Auditoría de Fichas y GRD (reemplazo)","Confidencial","Puerto Montt","https://www.chiletrabajos.cl/trabajo/3931825","","Jefatura de auditoría clínica y GRD. Es en regiones.","grd",0,0]
+];
+const BQ=[["Empleos con Propósito · Salud","https://www.empleosconproposito.cl/area-salud"],["Indeed · Contraloría médica","https://cl.indeed.com/q-contraloria-medica-empleos.html"],["Indeed · Enfermera docente","https://cl.indeed.com/q-enfermera-docente-empleos.html"],["Indeed · Enfermera calidad e IAAS","https://cl.indeed.com/q-enfermera-calidad-e-iaas-empleos.html"],["Jooble · Gestión de camas","https://cl.jooble.org/trabajo-enfermera+gesti%C3%B3n+de+camas"],["Jooble · Enfermera isapre, Santiago","https://cl.jooble.org/trabajo-enfermera+isapre/Santiago"],["Jooble · Enfermera calidad, Santiago","https://cl.jooble.org/trabajo-enfermera-calidad/Santiago"],["Chiletrabajos · Enfermera (más recientes)","https://www.chiletrabajos.cl/encuentra-un-empleo/150?2=enfermera&f=1"],["Trabajando.com · Enfermera","https://www.trabajando.cl/trabajo-enfermera"],["LinkedIn · Gestión de camas, Chile","https://www.linkedin.com/jobs/search/?keywords=gesti%C3%B3n%20de%20camas&location=Chile"],["LinkedIn · Contraloría médica, Chile","https://www.linkedin.com/jobs/search/?keywords=contralor%C3%ADa%20m%C3%A9dica&location=Chile"],["Empleos Públicos · Salud","https://www.empleospublicos.cl/"]];
+const IN=[
+["Auditor médico en enfermería (remoto)","Colsubsidio · Colombia","https://www.elempleo.com/co/ofertas-trabajo/auditor-medico-en-enfermeria-1886774363","Remoto · español","Auditoría de cuentas médicas. Revisar si pide registro profesional en Colombia."],
+["Enfermero auditor de cuentas médicas","Colombia","https://www.elempleo.com/co/ofertas-trabajo/enfermero-especialista-auditor-cuentas-medicas-1886764465","Remoto · español","Pide conocer los tarifarios colombianos y un posgrado en auditoría."],
+["Profesional de cuentas médicas","Colombia","https://www.elempleo.com/co/ofertas-trabajo/profesional-de-cuentas-medicas-pcd-1886771357","Remoto · español","Cuentas médicas con normativa colombiana."],
+["Care Management Nurse","MyVA Support · LATAM","https://jobgether.com/offer/69c5f9d400fd4c48a198c6b6-principal-care-management-pcm-nurse","Remoto · español e inglés","Gestión de casos y telesalud para enfermeras de LATAM. Pide inglés conversacional."],
+["Patient Care Coordinator (bilingüe)","Staffing for Doctors","https://apply.workable.com/staffing-for-doctors/jobs/view/9430F955D6","Remoto · inglés y español","Coordinación de pacientes a distancia."],
+["Case Coordinator","LatamRecruit","https://jobgether.com/offer/6a7e4582490731f1e19da317-case-coordinator","Remoto · LATAM","Coordinación de casos."],
+["Coordinador/a de Sistemas de Información de Salud","OPS / PAHO","https://unjobs.org/vacancies/1782860105678","Remoto · español","Consultoría de OPS. Conviene revisar los requisitos."],
+["Redactor/a de contenidos de simulación clínica","HealthySimulation.com","https://www.healthysimulation.com/es/trabajo/redactores-de-contenidos-de-simulaci%C3%B3n-sanitaria/","Freelance · español","Aprovecha la experiencia docente: artículos sobre simulación clínica."],
+["Redacción de contenido médico","Workana","https://www.workana.com/es/job/articulo-medico-de-1200-palabras-blog-post-1","Freelance · español","Proyectos por encargo. Workana publica proyectos de este tipo seguido."],
+["Docente online · Máster en Dirección de Unidades de Enfermería","UNIR (España)","https://www.unir.net/salud/master-direccion-gestion-unidades-enfermeria/claustro/","Online · español","No hay vacante publicada: se postula enviando el CV. El tema calza con tu experiencia en gestión."]
+];
+const PT=[["Torre.ai · Salud remota LATAM","https://torre.ai/sub/remote-latam-healthcare/jobs/2"],["OPS · Consultorías por país","https://www.paho.org/es/contratos-servicios"],["Impactpool (organismos internacionales)","https://www.impactpool.org"],["UNjobnet (ONU)","https://www.unjobnet.org"],["ReliefWeb Jobs (humanitario)","https://reliefweb.int/jobs"],["Idealist en español (ONG)","https://www.idealist.org/es"],["Elempleo Colombia · auditoría remota","https://www.elempleo.com/co/ofertas-empleo/"],["Workana · freelance","https://www.workana.com/jobs?category=writing-translation"]];
+const $=s=>document.querySelector(s);const ext='target="_blank" rel="noopener"';
+const NOM={todas:"Todas",gestion:"Gestión clínica y camas",contraloria:"Contraloría / isapre",grd:"GRD y auditoría",docencia:"Docencia"};
+function pintaCL(f){$('#cl').innerHTML=CL.filter(o=>f==='todas'||o[6]===f).sort((a,b)=>b[8]-a[8]||b[7]-a[7]).map(o=>`<div class="card"><div><h3>${o[0]}</h3><div class="meta">${o[1]} · ${o[2]}</div><div style="margin-top:6px">${o[8]?'<span class="tag urg">Cierra pronto</span>':''}<span class="tag ${o[7]?'':'ver'}">${o[7]?'Confirmada':'Revisar'}</span><span class="tag ver">${NOM[o[6]]}</span>${o[4]?`<span class="meta">${o[4]}</span>`:''}</div><p class="calce">${o[5]}</p></div><a class="btn" href="${o[3]}" ${ext}>Ver oferta</a></div>`).join('');
+document.querySelectorAll('#f button').forEach(b=>b.classList.toggle('on',b.dataset.f===f))}
+$('#f').innerHTML=Object.keys(NOM).map(k=>`<button data-f="${k}">${NOM[k]}</button>`).join('');
+$('#f').onclick=e=>e.target.dataset.f&&pintaCL(e.target.dataset.f);pintaCL('todas');
+$('#bq').innerHTML=BQ.map(b=>`<li><a href="${b[1]}" ${ext}>${b[0]}</a></li>`).join('');
+$('#in').innerHTML=IN.map(o=>`<div class="card"><div><h3>${o[0]}</h3><div class="meta">${o[1]} · ${o[3]}</div><p class="calce">${o[4]}</p></div><a class="btn" href="${o[2]}" ${ext}>Ver</a></div>`).join('');
+$('#pt').innerHTML=PT.map(b=>`<li><a href="${b[1]}" ${ext}>${b[0]}</a></li>`).join('');
+</script></body></html>
