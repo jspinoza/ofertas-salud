@@ -22,20 +22,14 @@ footer{color:var(--m);font-size:.85rem;text-align:center;padding:30px}
 @media(max-width:600px){.card{flex-direction:column}}
 </style></head><body>
 <header><h1>Ofertas seleccionadas para ti</h1>
-<p>Gestión clínica, gestión de camas, contraloría, GRD, calidad y docencia en enfermería. Primero Chile y después opciones internacionales. Actualizado el 11 de diciembre de 2026.</p></header>
+<p>Gestión clínica, gestión de camas, contraloría, GRD, calidad y docencia en enfermería. Santiago y opciones internacionales remotas. Actualizado el 11 de diciembre de 2026.</p></header>
 <main>
 <p class="nota">Cada tarjeta lleva el enlace a la oferta. Las marcadas <b>Confirmada</b> estaban abiertas al revisarlas. Las que dicen <b>Revisar</b> salieron en buscadores y conviene abrirlas para ver si siguen vigentes. Las que cierran pronto aparecen arriba.</p>
-<h2>Chile</h2><p class="sub">Santiago y la Región Metropolitana primero. Algunas son de regiones, por si te interesan.</p>
+<h2>Chile</h2><p class="sub">Solo Santiago y la Región Metropolitana.</p>
 <div class="filtros" id="f"></div><div id="cl"></div>
 <h2>Búsquedas listas en portales chilenos</h2><p class="sub">Enlaces que abren la búsqueda ya filtrada, para revisar ofertas nuevas cada semana.</p><ul class="port" id="bq"></ul>
-<h2>Internacional</h2><p class="sub">Trabajo remoto en español, docencia online, colaboración y consultorías. En cada una se indica qué piden.</p><div id="in"></div>
-<h2>Dónde seguir mirando afuera</h2><ul class="port" id="pt"></ul>
-<h2>Si algún día quieres ejercer en otro país</h2>
-<ul class="port">
-<li><b>España:</b> no hay barrera de idioma. La homologación del título tarda y suele pedir formación complementaria. <a href="https://www.ciencia.gob.es/Universidades/validate/homologacion/enfermero.html" target="_blank" rel="noopener">Ver trámite</a></li>
-<li><b>Canadá y Australia:</b> piden inglés clínico alto (IELTS u OET). <a href="https://cna-aiic.ca/en/nursing/regulated-nursing-in-canada/internationally-educated-nurses" target="_blank" rel="noopener">Canadá</a> · <a href="https://nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills" target="_blank" rel="noopener">Australia</a></li>
-<li><b>Alemania:</b> pide alemán B1 o B2 y reconocimiento del título. <a href="https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entering/admission-labour-market/nursing-and-care-professionals" target="_blank" rel="noopener">Ver requisitos</a></li>
-</ul>
+<h2>Internacional remoto</h2><p class="sub">Todas se trabajan desde Chile: remoto u online, sin moverte. En cada una se indica qué piden.</p><div id="in"></div>
+<h2>Dónde seguir buscando trabajo remoto internacional</h2><ul class="port" id="pt"></ul>
 </main><footer>Lista preparada por Kira · diciembre 2026</footer>
 <script>
 const CL=[
@@ -43,7 +37,6 @@ const CL=[
 ["Académico/a Disciplinar Enfermería","Universidad de Las Américas","Providencia","https://udla.trabajando.cl/trabajo/6139518-academico-a-disciplinar-enfermeria-providencia","Cierra 20-dic","Docencia en enfermería en Providencia.","docencia",1,1],
 ["Académico/a Disciplinar Enfermería","Universidad de Las Américas","Santiago Centro","https://udla.trabajando.cl/trabajo/6140143-academico-a-disciplinar-enfermeria-santiago-centro","Cierra 21-dic","Docencia en enfermería en Santiago Centro.","docencia",1,1],
 ["Académico/a Disciplinar Enfermería","Universidad de Las Américas","La Florida","https://udla.trabajando.cl/trabajo/6140116-academico-a-disciplinar-enfermeria-la-florida","Cierra 21-dic","Docencia en enfermería en la RM.","docencia",1,1],
-["Subdirector(a) Gestión del Cuidado de Enfermería","Servicio de Salud Ñuble","Chillán","https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144474&c=0&j=0&tipo=convpostularavisoTrabajo","Cierra 22-dic","Cargo directivo de gestión de enfermería. Es en regiones.","gestion",0,1],
 ["Coordinador(a) Campos Clínicos Enfermería","Universidad de Las Américas","Providencia","https://cl.trabajo.org/oferta-5486-421d98234ea65fb99d798c3e7ce51f7d","","Une la gestión con la docencia, en Providencia.","docencia",0,0],
 ["Enfermera Gestión Clínica y Calidad (reemplazo pre/postnatal)","Red de clínicas (confidencial)","Santiago","https://www.chiletrabajos.cl/trabajo/enfermera-gestion-clinica-y-calidad-3767997","Hasta 24-ene","Auditorías, indicadores de calidad y contraloría clínica, sin atención directa.","gestion",1,0],
 ["Coordinador(a) de Carrera Enfermería","CFT Santo Tomás","Puente Alto","https://santotomas.trabajando.cl/trabajo/6156111-coordinador-a-de-carrera-enfermeria-jornada-laboral-mixta-diurna-vespertina-sede-puente-alto-oferta-inclusiva","Cierra 29-ene","Coordinación académica de una carrera de enfermería.","docencia",1,0],
@@ -58,7 +51,6 @@ const CL=[
 ["Enfermera/o Clínico (gestión y supervisión)","Confidencial","Santiago","https://www.chiletrabajos.cl/trabajo/enfermera-o-cl-nico-3941280","Hasta 13-feb","Gestión y supervisión de equipos.","gestion",0,0],
 ["Codificador GRD","Clínica privada","Providencia","https://www.chiletrabajos.cl/trabajo/codificador-grd-3929209","Hasta 24-ene","GRD y codificación. La renta es más baja.","grd",1,0],
 ["Codificador/a GRD","RedSalud Vitacura","Vitacura","https://www.trabajando.cl/trabajo/6070609-codificador-a-grd-redsalud-vitacura","","GRD en clínica.","grd",0,0],
-["Jefatura Auditoría de Fichas y GRD (reemplazo)","Confidencial","Puerto Montt","https://www.chiletrabajos.cl/trabajo/3931825","","Jefatura de auditoría clínica y GRD. Es en regiones.","grd",0,0]
 ];
 const BQ=[["Empleos con Propósito · Salud","https://www.empleosconproposito.cl/area-salud"],["Indeed · Contraloría médica","https://cl.indeed.com/q-contraloria-medica-empleos.html"],["Indeed · Enfermera docente","https://cl.indeed.com/q-enfermera-docente-empleos.html"],["Indeed · Enfermera calidad e IAAS","https://cl.indeed.com/q-enfermera-calidad-e-iaas-empleos.html"],["Jooble · Gestión de camas","https://cl.jooble.org/trabajo-enfermera+gesti%C3%B3n+de+camas"],["Jooble · Enfermera isapre, Santiago","https://cl.jooble.org/trabajo-enfermera+isapre/Santiago"],["Jooble · Enfermera calidad, Santiago","https://cl.jooble.org/trabajo-enfermera-calidad/Santiago"],["Chiletrabajos · Enfermera (más recientes)","https://www.chiletrabajos.cl/encuentra-un-empleo/150?2=enfermera&f=1"],["Trabajando.com · Enfermera","https://www.trabajando.cl/trabajo-enfermera"],["LinkedIn · Gestión de camas, Chile","https://www.linkedin.com/jobs/search/?keywords=gesti%C3%B3n%20de%20camas&location=Chile"],["LinkedIn · Contraloría médica, Chile","https://www.linkedin.com/jobs/search/?keywords=contralor%C3%ADa%20m%C3%A9dica&location=Chile"],["Empleos Públicos · Salud","https://www.empleospublicos.cl/"]];
 const IN=[
@@ -73,7 +65,7 @@ const IN=[
 ["Redacción de contenido médico","Workana","https://www.workana.com/es/job/articulo-medico-de-1200-palabras-blog-post-1","Freelance · español","Proyectos por encargo. Workana publica proyectos de este tipo seguido."],
 ["Docente online · Máster en Dirección de Unidades de Enfermería","UNIR (España)","https://www.unir.net/salud/master-direccion-gestion-unidades-enfermeria/claustro/","Online · español","No hay vacante publicada: se postula enviando el CV. El tema calza con tu experiencia en gestión."]
 ];
-const PT=[["Torre.ai · Salud remota LATAM","https://torre.ai/sub/remote-latam-healthcare/jobs/2"],["OPS · Consultorías por país","https://www.paho.org/es/contratos-servicios"],["Impactpool (organismos internacionales)","https://www.impactpool.org"],["UNjobnet (ONU)","https://www.unjobnet.org"],["ReliefWeb Jobs (humanitario)","https://reliefweb.int/jobs"],["Idealist en español (ONG)","https://www.idealist.org/es"],["Elempleo Colombia · auditoría remota","https://www.elempleo.com/co/ofertas-empleo/"],["Workana · freelance","https://www.workana.com/jobs?category=writing-translation"]];
+const PT=[["Torre.ai · Salud remota LATAM","https://torre.ai/sub/remote-latam-healthcare/jobs/2"],["OPS · Consultorías por país","https://www.paho.org/es/contratos-servicios"],["Impactpool (organismos internacionales)","https://www.impactpool.org"],["UNjobnet (ONU)","https://www.unjobnet.org"],["ReliefWeb Jobs · filtro remoto","https://reliefweb.int/jobs?advanced-search=%28TY263%29"],["Idealist en español (ONG)","https://www.idealist.org/es"],["Elempleo Colombia · auditoría remota","https://www.elempleo.com/co/ofertas-empleo/"],["Workana · freelance","https://www.workana.com/jobs?category=writing-translation"]];
 const $=s=>document.querySelector(s);const ext='target="_blank" rel="noopener"';
 const NOM={todas:"Todas",gestion:"Gestión clínica y camas",contraloria:"Contraloría / isapre",grd:"GRD y auditoría",docencia:"Docencia"};
 function pintaCL(f){$('#cl').innerHTML=CL.filter(o=>f==='todas'||o[6]===f).sort((a,b)=>b[8]-a[8]||b[7]-a[7]).map(o=>`<div class="card"><div><h3>${o[0]}</h3><div class="meta">${o[1]} · ${o[2]}</div><div style="margin-top:6px">${o[8]?'<span class="tag urg">Cierra pronto</span>':''}<span class="tag ${o[7]?'':'ver'}">${o[7]?'Confirmada':'Revisar'}</span><span class="tag ver">${NOM[o[6]]}</span>${o[4]?`<span class="meta">${o[4]}</span>`:''}</div><p class="calce">${o[5]}</p></div><a class="btn" href="${o[3]}" ${ext}>Ver oferta</a></div>`).join('');
